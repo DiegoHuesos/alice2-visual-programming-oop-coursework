@@ -24,10 +24,22 @@ The three scenes run in sequence. Inside the routine, a loop repeats movements a
 | [Heights](worlds/heights.a2w) | The minimum, maximum and average of a set of heights. | [View code](listings/heights.html) |
 | [Summations](worlds/summations.a2w) | A sum calculated from user input. | — |
 
-## Run a world or read its code
+## Install Alice 2
 
-1. Download the repository as a ZIP and extract it, or clone it with `git clone https://github.com/DiegoHuesos/alice2-visual-programming-coursework.git`.
-2. In **Alice 2**, open a `.a2w` file from `worlds/`. Click **Play** to run the scene. To see what starts it, inspect the world’s events and follow the method called at startup.
-3. To read an exported program without installing Alice, open one of the four files in `listings/` in a browser. Each HTML file is a static listing of events and methods.
+These worlds use the Alice 2 `.a2w` format. On a desktop or laptop, download **Alice 2.6.1** for your operating system under **English Gallery Complete** on the [official Alice 2 download page](https://www.alice.org/get-alice/alice-2/).
+
+| System | Install and launch |
+| --- | --- |
+| Windows | Right-click the downloaded ZIP, choose **Extract All**, then open the extracted folder and double-click `Alice.exe`. Keep it with the other extracted files. |
+| macOS | Open the downloaded `.dmg`, drag Alice into **Applications**, then launch it from there. |
+| Debian or Ubuntu | From the folder containing the download, run `sudo apt install ./Alice_2_6_1.deb`, then launch Alice from the applications menu. |
+
+## Run your first world
+
+1. On this repository’s GitHub page, choose **Code → Download ZIP** and extract the coursework. If you use Git, you can get the same files with `git clone https://github.com/DiegoHuesos/alice2-visual-programming-coursework.git`.
+2. Launch Alice 2 and choose **File → Open World**. In the coursework folder, select `worlds/under-the-sea.a2w`. You can open any of the eight worlds the same way.
+3. Click **Play** in the editor. In *Bajo del mar*, watch the swimming routine, enter `no` when asked whether to repeat it, then enter `MAR` to see the swimmer’s speed. Play again and enter `EMBOTELLADORA` at the last prompt to try the bottle calculation.
+
+To follow the logic in Alice, find **When the world starts** in the events panel and open the method it calls. To read the code in a browser, open [the HTML listing for *Bajo del mar*](listings/under-the-sea.html) from your downloaded copy. The four files in `listings/` are static exports you can read without installing Alice.
 
 The [companion Java repository](https://github.com/DiegoHuesos/java-fundamentals-oop-algorithms) contains the course’s object-oriented programming, algorithms and Swing exercises, including Conecta4.
