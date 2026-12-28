@@ -12,6 +12,15 @@ The three scenes run in sequence. Inside the routine, a loop repeats movements a
 
 [Open the world file](worlds/under-the-sea.a2w) · [Read the exported program](listings/under-the-sea.html)
 
+### Windows test results
+
+I ran *Bajo del mar* twice on Windows with Alice 2.6.1, choosing a different answer each time. The student fish displayed both results in a speech bubble.
+
+| Answer entered | Value displayed | Meaning |
+| --- | --- | --- |
+| `MAR` | `4.5` | The swimmer’s speed in km/h. |
+| `EMBOTELLADORA` | `1080.0` | The number of bottles filled in 90 minutes. |
+
 ## Other worlds
 
 | World | What to look for | HTML listing |
