@@ -1,20 +1,6 @@
 # Alice 2 Visual Programming Coursework
 
-Seven exercises and one team project from *Algoritmos y Programas I* at ITAM. The Alice 2 worlds turn visual programs into animated scenes you can play, inspect and edit. Start with *Bajo del mar* to see how a swimmer’s routine leads to two different calculations.
-
-
-## Featured exercise · Bajo del mar
-
-![The teacher fish asks the student “¿Estás listo para tu rutina?” on the sea floor](exercises/under-the-sea/under-the-sea.png)
-
-A student fish performs a swimming routine for its teacher. The animation combines a loop with simultaneous movements. After the routine, enter `no` to skip the replay and choose a question. Both branches were tested on Windows with Alice 2.6.1.
-
-| Enter | Question | Result shown |
-| --- | --- | --- |
-| `MAR` | How fast does the fish swim if it covers 1.5 km in 20 minutes? | `4.5` km/h |
-| `EMBOTELLADORA` | If a machine fills 240 bottles in 20 minutes, how many can it fill in 90 minutes? | `1080.0` bottles |
-
-[Open the world](exercises/under-the-sea/under-the-sea.a2w) · [Read the visual program (HTML)](exercises/under-the-sea/under-the-sea.html)
+Seven exercises and one team project from *Algoritmos y Programas I* at ITAM. The Alice 2 worlds turn visual programs into animated scenes you can play, inspect and edit.
 
 ## Team project · Dr. Fluxograma
 
@@ -52,10 +38,10 @@ These screenshots were taken during playback in Alice 2.6.1 on Windows. Select a
 | ![The gymnast stands on the floor with both arms extended](exercises/gymnast/scene.png) | ![A character tells the frog “¡Muy bien!”](exercises/jumping-frog/scene.png) |
 | Moves, turns and rolls form a gymnastics routine. [Report (PDF)](exercises/gymnast/gymnast.pdf) | A reusable method controls the frog’s jump. [Visual program (HTML)](exercises/jumping-frog/jumping-frog.html) · [Report (PDF)](exercises/jumping-frog/jumping-frog.pdf) |
 
-| [Heights](exercises/heights/heights.a2w) | [Travel Cost](exercises/travel-cost/travel-cost.a2w) |
-| --- | --- |
-| ![A character introduces the average with the speech bubble “Promedio igual a”](exercises/heights/scene.png) | ![A passenger jet seen from the side above a green field](exercises/travel-cost/scene.png) |
-| Enter a series of heights and the character reports their average, maximum and minimum. [Visual program (HTML)](exercises/heights/heights.html) | A distance prompt starts the fare calculation for a plane trip. |
+| [Heights](exercises/heights/heights.a2w) | [Travel Cost](exercises/travel-cost/travel-cost.a2w) | [Bajo del mar](exercises/under-the-sea/under-the-sea.a2w) |
+| --- | --- | --- |
+| ![A character introduces the average with the speech bubble “Promedio igual a”](exercises/heights/scene.png) | ![A passenger jet seen from the side above a green field](exercises/travel-cost/scene.png) | ![The teacher fish asks the student “¿Estás listo para tu rutina?” on the sea floor](exercises/under-the-sea/under-the-sea.png) |
+| Enter a series of heights and the character reports their average, maximum and minimum. [Visual program (HTML)](exercises/heights/heights.html) | A distance prompt starts the fare calculation for a plane trip. | After the fish’s swimming routine, enter `no` to skip the replay. In testing, `MAR` gave `4.5` km/h for 1.5 km in 20 minutes. `EMBOTELLADORA` gave `1080.0` bottles in 90 minutes at 240 bottles per 20 minutes. [Visual program (HTML)](exercises/under-the-sea/under-the-sea.html) |
 
 ## Getting started
 
