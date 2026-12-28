@@ -1,63 +1,53 @@
 # Alice 2 Visual Programming Coursework
 
-Alice 2 coursework from *Algoritmos y Programas I* at ITAM. The repository contains seven standalone exercises and a playable reconstruction of our team project. Four exercises include an HTML export of their visual program.
+Seven exercises and one team project from *Algoritmos y Programas I* at ITAM. The Alice 2 worlds turn visual programs into animated scenes you can play, inspect and edit. Start with *Bajo del mar* to see how a swimmer’s routine leads to two different calculations.
 
-## Featured world · Bajo del mar
+## Getting started
 
-![Saved Alice 2 preview of two fish near the sea floor](images/under-the-sea.png)
+1. Download the coursework using **Code → Download ZIP** and extract it, or clone it with `git clone https://github.com/DiegoHuesos/alice2-visual-programming-coursework.git`.
+2. Download [Alice 2.6.1 (English Gallery Complete)](https://www.alice.org/get-alice/alice-2/) for your operating system. On Windows, extract the entire ZIP before launching `Alice.exe`. On macOS, open the `.dmg` and drag Alice to Applications. On Debian or Ubuntu, install the downloaded package with `sudo apt install ./Alice_2_6_1.deb`.
+3. In Alice, select **File → Open World**, choose an `.a2w` file and click **Play**. To follow the visual program, open the method called by **When the world starts**. You can also open the HTML exports directly in a browser.
 
-In *Bajo del mar* (Under the Sea), a teacher asks a student to perform a swimming routine. The viewer can replay it and then choose one of two questions. Choosing `MAR` calculates the swimmer’s speed over 1.5 km in 20 minutes. The other branch uses a bottling machine’s output of 240 bottles in 20 minutes to predict its output in 90 minutes.
+## Featured exercise · Bajo del mar
 
-The three scenes run in sequence. Inside the routine, a loop repeats movements and some actions run together. Two separate methods, `calculaVelocidad` and `calculaBotellas`, handle the arithmetic. The dialogue and prompts are in Spanish.
+![Two fish facing each other near the sea floor in Bajo del mar](exercises/under-the-sea/under-the-sea.png)
 
-[Open the world file](worlds/under-the-sea.a2w) · [Read the exported program](listings/under-the-sea.html)
+A student fish performs a swimming routine for its teacher. The animation combines a loop with simultaneous movements. After the routine, enter `no` to skip the replay and choose a question. Both branches were tested on Windows with Alice 2.6.1.
 
-### Windows test results
-
-I ran *Bajo del mar* twice on Windows with Alice 2.6.1, choosing a different answer each time. The student fish displayed both results in a speech bubble.
-
-| Answer entered | Value displayed | Meaning |
+| Enter | Question | Result shown |
 | --- | --- | --- |
-| `MAR` | `4.5` | The swimmer’s speed in km/h. |
-| `EMBOTELLADORA` | `1080.0` | The number of bottles filled in 90 minutes. |
+| `MAR` | How fast does the fish swim if it covers 1.5 km in 20 minutes? | `4.5` km/h |
+| `EMBOTELLADORA` | If a machine fills 240 bottles in 20 minutes, how many can it fill in 90 minutes? | `1080.0` bottles |
+
+[Open the world](exercises/under-the-sea/under-the-sea.a2w) · [Read the visual program (HTML)](exercises/under-the-sea/under-the-sea.html)
 
 ## Team project · Dr. Fluxograma
 
-In *Salvando a la CDMX de los malvados planes del Dr. Fluxograma*, Agent Yamil follows Control’s radio instructions into the desert. A factorial unlocks the entrance to the hideout. Inside, Saltitos the rabbit challenges Yamil to sum a series. The doctor then converts pounds to kilograms and Fahrenheit to Celsius and calculates a Fibonacci number before Control signs off.
+In *Salvando a la CDMX de los malvados planes del Dr. Fluxograma*, Agent Yamil solves a factorial puzzle to enter a desert hideout, meets Saltitos the rabbit and reaches the doctor’s laboratory before reporting back to Control.
 
-Alberto André Alonso Escalante, Yamil Yael Sánchez Galván and Diego Hernández Delgado created the original project for Ana Eugenia Díaz Rosiñol’s class in 2017. The 14-page report preserves their screenshots, walkthrough, pseudocode and flowcharts. The playable reconstruction uses characters and arithmetic methods from the surviving *Sumatorias* world to recreate the four scenes described in the report.
+Alberto André Alonso Escalante, Yamil Yael Sánchez Galván and Diego Hernández Delgado created the original project for Ana Eugenia Díaz Rosiñol’s class in 2017. Their 14-page report includes screenshots, pseudocode and flowcharts. The playable world is a later reconstruction of the four scenes, built from the characters and arithmetic methods in the surviving *Sumatorias* world.
 
-To replay the Windows test in Alice 2.6.1, enter `5` at the rock (5! = 120) and `4` for Saltitos (1 + 2 + 3 + 4 = 10). In the lab, enter `221` pounds, `68` °F and Fibonacci position `8`. The doctor displays 100 kg, 20 °C and 13 before the scene returns to Control. The game uses the report’s conversion factor of 2.21 lb/kg and counts zero as the first Fibonacci term.
-
-[Play the reconstruction in Alice 2](projects/dr-fluxograma/dr-fluxograma.a2w) · [Read the original team report (PDF)](projects/dr-fluxograma/dr-fluxograma.pdf)
-
-## Other worlds
-
-| World | What to look for | Code and reports |
+| Scene | Inputs tested on Windows with Alice 2.6.1 | Result |
 | --- | --- | --- |
-| [Gymnast](exercises/gymnast/gymnast.a2w) | A sequence of moves, turns and rolls. | [Assignment report (PDF)](exercises/gymnast/gymnast.pdf) |
-| [Jumping Frog](exercises/jumping-frog/jumping-frog.a2w) | A reusable method for the frog’s jump. | [View code](exercises/jumping-frog/jumping-frog.html) · [Assignment report (PDF)](exercises/jumping-frog/jumping-frog.pdf) |
-| [Dragon and frog](worlds/dragon-and-frog.a2w) | Flying and jumping behaviors in the same scene. | — |
-| [Castle](worlds/castle.a2w) | Several characters coordinated across scenes. | [View code](listings/castle.html) |
-| [Travel cost](worlds/travel-cost.a2w) | Arithmetic with trip distance, duration and cost. | — |
-| [Heights](worlds/heights.a2w) | The minimum, maximum and average of a set of heights. | [View code](listings/heights.html) |
+| Desert entrance | `5` | 5! = 120. The entrance opens. |
+| Saltitos’s hideout | `4` | 1 + 2 + 3 + 4 = 10. |
+| Laboratory | `221` lb, `68` °F, Fibonacci position `8` | 100 kg, 20 °C and 13. The mission returns to Control. |
 
-## Install Alice 2
+The lab uses the report’s conversion factor of 2.21 lb/kg and counts zero as the first Fibonacci term.
 
-These worlds use the Alice 2 `.a2w` format. On a desktop or laptop, download **Alice 2.6.1** for your operating system under **English Gallery Complete** on the [official Alice 2 download page](https://www.alice.org/get-alice/alice-2/).
+[Open the reconstructed world](projects/dr-fluxograma/dr-fluxograma.a2w) · [Read the original team report (PDF)](projects/dr-fluxograma/dr-fluxograma.pdf)
 
-| System | Install and launch |
-| --- | --- |
-| Windows | Right-click the downloaded ZIP, choose **Extract All**, then open the extracted folder and double-click `Alice.exe`. Keep it with the other extracted files. |
-| macOS | Open the downloaded `.dmg`, drag Alice into **Applications**, then launch it from there. |
-| Debian or Ubuntu | From the folder containing the download, run `sudo apt install ./Alice_2_6_1.deb`, then launch Alice from the applications menu. |
+## Other exercises
 
-## Run your first world
+Each folder in `exercises/` contains one world and its available materials. The team project and its report are together in `projects/dr-fluxograma/`.
 
-1. On this repository’s GitHub page, choose **Code → Download ZIP** and extract the coursework. If you use Git, you can get the same files with `git clone https://github.com/DiegoHuesos/alice2-visual-programming-coursework.git`.
-2. Launch Alice 2 and choose **File → Open World**. Select `worlds/under-the-sea.a2w` for the example below, or `projects/dr-fluxograma/dr-fluxograma.a2w` for the team project.
-3. Click **Play** in the editor. In *Bajo del mar*, watch the swimming routine, enter `no` when asked whether to repeat it, then enter `MAR` to see the swimmer’s speed. Play again and enter `EMBOTELLADORA` at the last prompt to try the bottle calculation.
+| Alice world | What to look for | Supporting material |
+| --- | --- | --- |
+| [Castle](exercises/castle/castle.a2w) | Several characters coordinate their actions in one scene. | [Visual program (HTML)](exercises/castle/castle.html) |
+| [Dragon and Frog](exercises/dragon-and-frog/dragon-and-frog.a2w) | Flying and jumping in the same scene. | — |
+| [Gymnast](exercises/gymnast/gymnast.a2w) | A routine built from moves, turns and rolls. | [Report (PDF)](exercises/gymnast/gymnast.pdf) |
+| [Heights](exercises/heights/heights.a2w) | Find the minimum, maximum and average of a set of heights. | [Visual program (HTML)](exercises/heights/heights.html) |
+| [Jumping Frog](exercises/jumping-frog/jumping-frog.a2w) | A reusable method controls the frog’s jump. | [Visual program (HTML)](exercises/jumping-frog/jumping-frog.html) · [Report (PDF)](exercises/jumping-frog/jumping-frog.pdf) |
+| [Travel Cost](exercises/travel-cost/travel-cost.a2w) | Calculate a trip’s cost from distance, duration and expenses. | — |
 
-To follow the logic in Alice, find **When the world starts** in the events panel and open the method it calls. You can also open any of the four HTML exports in a browser without installing Alice, including [the listing for *Bajo del mar*](listings/under-the-sea.html).
-
-The [companion Java repository](https://github.com/DiegoHuesos/java-fundamentals-oop-algorithms) contains the course’s object-oriented programming, algorithms and Swing exercises, including Conecta4.
+The course’s Java algorithms, object-oriented programming exercises and Swing projects are in the [companion Java repository](https://github.com/DiegoHuesos/java-fundamentals-oop-algorithms).
