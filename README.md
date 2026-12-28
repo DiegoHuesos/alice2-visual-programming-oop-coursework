@@ -1,6 +1,6 @@
 # Alice 2 Visual Programming Coursework
 
-Eight worlds I built in Alice 2 for *Algoritmos y Programas I* at ITAM. The exercises range from choreographing a single character to using input, loops and arithmetic to change what happens in a scene. Four worlds include an HTML export of their visual program.
+Alice 2 coursework from *Algoritmos y Programas I* at ITAM. The repository contains seven standalone exercises and a playable reconstruction of our team project. Four exercises include an HTML export of their visual program.
 
 ## Featured world · Bajo del mar
 
@@ -23,9 +23,13 @@ I ran *Bajo del mar* twice on Windows with Alice 2.6.1, choosing a different ans
 
 ## Team project · Dr. Fluxograma
 
-In *Salvando a la CDMX de los malvados planes del Dr. Fluxograma*, Agent Yamil follows Control’s instructions to reach the doctor’s hideout. The story turns algorithms into puzzles: the player must find a number whose factorial is 120 to open the entrance, and a later challenge asks for a term in the Fibonacci sequence.
+In *Salvando a la CDMX de los malvados planes del Dr. Fluxograma*, Agent Yamil follows Control’s radio instructions into the desert. A factorial unlocks the entrance to the hideout. Inside, Saltitos the rabbit challenges Yamil to sum a series. The doctor then converts pounds to kilograms and Fahrenheit to Celsius and calculates a Fibonacci number before Control signs off.
 
-Alberto André Alonso Escalante, Yamil Yael Sánchez Galván and Diego Hernández Delgado created the project for Ana Eugenia Díaz Rosiñol’s class in 2017. Only the report is available for this project. Its 14 pages include a walkthrough in Spanish, screenshots of the original world, pseudocode and flowcharts. [Read the team report (PDF)](reports/dr-fluxograma.pdf)
+Alberto André Alonso Escalante, Yamil Yael Sánchez Galván and Diego Hernández Delgado created the original project for Ana Eugenia Díaz Rosiñol’s class in 2017. The 14-page report preserves their screenshots, walkthrough, pseudocode and flowcharts. The playable reconstruction uses characters and arithmetic methods from the surviving *Sumatorias* world to recreate the four scenes described in the report.
+
+To replay the Windows test in Alice 2.6.1, enter `5` at the rock (5! = 120) and `4` for Saltitos (1 + 2 + 3 + 4 = 10). In the lab, enter `221` pounds, `68` °F and Fibonacci position `8`. The doctor displays 100 kg, 20 °C and 13 before the scene returns to Control. The game uses the report’s conversion factor of 2.21 lb/kg and counts zero as the first Fibonacci term.
+
+[Play the reconstruction in Alice 2](projects/dr-fluxograma/dr-fluxograma.a2w) · [Read the original team report (PDF)](projects/dr-fluxograma/dr-fluxograma.pdf)
 
 ## Other worlds
 
@@ -37,7 +41,6 @@ Alberto André Alonso Escalante, Yamil Yael Sánchez Galván and Diego Hernánde
 | [Castle](worlds/castle.a2w) | Several characters coordinated across scenes. | [View code](listings/castle.html) |
 | [Travel cost](worlds/travel-cost.a2w) | Arithmetic with trip distance, duration and cost. | — |
 | [Heights](worlds/heights.a2w) | The minimum, maximum and average of a set of heights. | [View code](listings/heights.html) |
-| [Summations](worlds/summations.a2w) | A sum calculated from user input. | — |
 
 ## Install Alice 2
 
@@ -52,7 +55,7 @@ These worlds use the Alice 2 `.a2w` format. On a desktop or laptop, download **A
 ## Run your first world
 
 1. On this repository’s GitHub page, choose **Code → Download ZIP** and extract the coursework. If you use Git, you can get the same files with `git clone https://github.com/DiegoHuesos/alice2-visual-programming-coursework.git`.
-2. Launch Alice 2 and choose **File → Open World**. In the coursework folder, select `worlds/under-the-sea.a2w`. You can open any of the eight worlds the same way.
+2. Launch Alice 2 and choose **File → Open World**. Select `worlds/under-the-sea.a2w` for the example below, or `projects/dr-fluxograma/dr-fluxograma.a2w` for the team project.
 3. Click **Play** in the editor. In *Bajo del mar*, watch the swimming routine, enter `no` when asked whether to repeat it, then enter `MAR` to see the swimmer’s speed. Play again and enter `EMBOTELLADORA` at the last prompt to try the bottle calculation.
 
 To follow the logic in Alice, find **When the world starts** in the events panel and open the method it calls. To read the code in a browser, open [the HTML listing for *Bajo del mar*](listings/under-the-sea.html) from your downloaded copy. The four files in `listings/` are static exports you can read without installing Alice.
