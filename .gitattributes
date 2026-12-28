@@ -1,0 +1,4 @@
+*.a2w binary
+*.png binary
+*.html -text
+*.md text eol=lf
