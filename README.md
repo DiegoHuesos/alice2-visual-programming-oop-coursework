@@ -25,7 +25,7 @@ A student fish performs a swimming routine for its teacher. The animation combin
 
 In *Salvando a la CDMX de los malvados planes del Dr. Fluxograma*, Agent Yamil solves a factorial puzzle to enter a desert hideout, meets Saltitos the rabbit and reaches the doctor’s laboratory before reporting back to Control.
 
-Alberto André Alonso Escalante, Yamil Yael Sánchez Galván and Diego Hernández Delgado created the original project for Ana Eugenia Díaz Rosiñol’s class in 2017. Their 14-page report includes screenshots, pseudocode and flowcharts. The playable world is a later reconstruction of the four scenes, built from the characters and arithmetic methods in the surviving *Sumatorias* world.
+Alberto André Alonso Escalante, Yamil Yael Sánchez Galván and Diego Hernández Delgado developed the project for Ana Eugenia Díaz Rosiñol’s class in 2017. Their 14-page report follows the mission through its four scenes and explains the puzzles with screenshots, pseudocode and flowcharts.
 
 | Scene | Inputs tested on Windows with Alice 2.6.1 | Result |
 | --- | --- | --- |
@@ -35,7 +35,7 @@ Alberto André Alonso Escalante, Yamil Yael Sánchez Galván and Diego Hernánde
 
 The lab uses the report’s conversion factor of 2.21 lb/kg and counts zero as the first Fibonacci term.
 
-[Open the reconstructed world](projects/dr-fluxograma/dr-fluxograma.a2w) · [Read the original team report (PDF)](projects/dr-fluxograma/dr-fluxograma.pdf)
+[Open the world in Alice 2](projects/dr-fluxograma/dr-fluxograma.a2w) · [Read the team report (PDF)](projects/dr-fluxograma/dr-fluxograma.pdf)
 
 ## Other exercises
 
