@@ -35,8 +35,8 @@ To replay the Windows test in Alice 2.6.1, enter `5` at the rock (5! = 120) and 
 
 | World | What to look for | Code and reports |
 | --- | --- | --- |
-| [Gymnast](worlds/gymnast.a2w) | A sequence of moves, turns and rolls. | [Assignment report (PDF)](reports/gymnast.pdf) |
-| [Jumping frog](worlds/jumping-frog.a2w) | A reusable method for the frog’s jump. | [View code](listings/jumping-frog.html) · [Assignment report (PDF)](reports/jumping-frog.pdf) |
+| [Gymnast](exercises/gymnast/gymnast.a2w) | A sequence of moves, turns and rolls. | [Assignment report (PDF)](exercises/gymnast/gymnast.pdf) |
+| [Jumping Frog](exercises/jumping-frog/jumping-frog.a2w) | A reusable method for the frog’s jump. | [View code](exercises/jumping-frog/jumping-frog.html) · [Assignment report (PDF)](exercises/jumping-frog/jumping-frog.pdf) |
 | [Dragon and frog](worlds/dragon-and-frog.a2w) | Flying and jumping behaviors in the same scene. | — |
 | [Castle](worlds/castle.a2w) | Several characters coordinated across scenes. | [View code](listings/castle.html) |
 | [Travel cost](worlds/travel-cost.a2w) | Arithmetic with trip distance, duration and cost. | — |
@@ -58,6 +58,6 @@ These worlds use the Alice 2 `.a2w` format. On a desktop or laptop, download **A
 2. Launch Alice 2 and choose **File → Open World**. Select `worlds/under-the-sea.a2w` for the example below, or `projects/dr-fluxograma/dr-fluxograma.a2w` for the team project.
 3. Click **Play** in the editor. In *Bajo del mar*, watch the swimming routine, enter `no` when asked whether to repeat it, then enter `MAR` to see the swimmer’s speed. Play again and enter `EMBOTELLADORA` at the last prompt to try the bottle calculation.
 
-To follow the logic in Alice, find **When the world starts** in the events panel and open the method it calls. To read the code in a browser, open [the HTML listing for *Bajo del mar*](listings/under-the-sea.html) from your downloaded copy. The four files in `listings/` are static exports you can read without installing Alice.
+To follow the logic in Alice, find **When the world starts** in the events panel and open the method it calls. You can also open any of the four HTML exports in a browser without installing Alice, including [the listing for *Bajo del mar*](listings/under-the-sea.html).
 
 The [companion Java repository](https://github.com/DiegoHuesos/java-fundamentals-oop-algorithms) contains the course’s object-oriented programming, algorithms and Swing exercises, including Conecta4.
