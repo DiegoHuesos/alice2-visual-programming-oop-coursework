@@ -1,4 +1,4 @@
-# Alice 2 Visual Programming Coursework
+# Alice 2 Coursework: Visual Programming and Object-Oriented Programming (OOP)
 
 This collection includes seven exercises and the [Dr. Fluxograma team project](#team-project--dr-fluxograma) from *Algoritmos y Programas I* at ITAM.
 
