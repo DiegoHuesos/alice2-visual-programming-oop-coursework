@@ -1,6 +1,8 @@
 # Alice 2 Visual Programming Coursework
 
-Seven exercises and the [Dr. Fluxograma team project](#team-project--dr-fluxograma) from *Algoritmos y Programas I* at ITAM. The Alice 2 worlds turn visual programs into animated scenes you can play, inspect and edit.
+This collection includes seven exercises and the [Dr. Fluxograma team project](#team-project--dr-fluxograma) from *Algoritmos y Programas I* at ITAM.
+
+Alice 2 is a visual programming environment for learning to code through 3D animation. You place objects in a scene called a *world*, then drag instructions into a method to tell those objects when to move, turn or speak. In *Dragon and Frog*, for example, a loop calls the frog’s jump method three times before the dragon appears. Press **Play** to see how the instructions translate into movement.
 
 ## Exercise gallery
 
