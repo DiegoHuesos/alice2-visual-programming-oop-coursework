@@ -21,12 +21,18 @@ I ran *Bajo del mar* twice on Windows with Alice 2.6.1, choosing a different ans
 | `MAR` | `4.5` | The swimmer’s speed in km/h. |
 | `EMBOTELLADORA` | `1080.0` | The number of bottles filled in 90 minutes. |
 
+## Team project · Dr. Fluxograma
+
+In *Salvando a la CDMX de los malvados planes del Dr. Fluxograma*, Agent Yamil follows Control’s instructions to reach the doctor’s hideout. The story turns algorithms into puzzles: the player must find a number whose factorial is 120 to open the entrance, and a later challenge asks for a term in the Fibonacci sequence.
+
+Alberto André Alonso Escalante, Yamil Yael Sánchez Galván and Diego Hernández Delgado created the project for Ana Eugenia Díaz Rosiñol’s class in 2017. Only the report is available for this project. Its 14 pages include a walkthrough in Spanish, screenshots of the original world, pseudocode and flowcharts. [Read the team report (PDF)](reports/dr-fluxograma.pdf)
+
 ## Other worlds
 
-| World | What to look for | HTML listing |
+| World | What to look for | Code and reports |
 | --- | --- | --- |
-| [Gymnast](worlds/gymnast.a2w) | A sequence of moves, turns and rolls. | — |
-| [Jumping frog](worlds/jumping-frog.a2w) | A reusable method for the frog’s jump. | [View code](listings/jumping-frog.html) |
+| [Gymnast](worlds/gymnast.a2w) | A sequence of moves, turns and rolls. | [Assignment report (PDF)](reports/gymnast.pdf) |
+| [Jumping frog](worlds/jumping-frog.a2w) | A reusable method for the frog’s jump. | [View code](listings/jumping-frog.html) · [Assignment report (PDF)](reports/jumping-frog.pdf) |
 | [Dragon and frog](worlds/dragon-and-frog.a2w) | Flying and jumping behaviors in the same scene. | — |
 | [Castle](worlds/castle.a2w) | Several characters coordinated across scenes. | [View code](listings/castle.html) |
 | [Travel cost](worlds/travel-cost.a2w) | Arithmetic with trip distance, duration and cost. | — |
