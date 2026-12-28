@@ -1,6 +1,25 @@
 # Alice 2 Visual Programming Coursework
 
-Seven exercises and one team project from *Algoritmos y Programas I* at ITAM. The Alice 2 worlds turn visual programs into animated scenes you can play, inspect and edit.
+Seven exercises and the [Dr. Fluxograma team project](#team-project--dr-fluxograma) from *Algoritmos y Programas I* at ITAM. The Alice 2 worlds turn visual programs into animated scenes you can play, inspect and edit.
+
+## Exercise gallery
+
+These screenshots were taken during playback in Alice 2.6.1 on Windows. Select an exercise title to open its world file.
+
+| [Castle](exercises/castle/castle.a2w) | [Dragon and Frog](exercises/dragon-and-frog/dragon-and-frog.a2w) |
+| --- | --- |
+| ![A wizard greets three frogs outside a stone castle](exercises/castle/scene.png) | ![A red dragon lands beside a frog near a flag](exercises/dragon-and-frog/scene.png) |
+| A wizard and three frogs take turns across four scenes. [Visual program (HTML)](exercises/castle/castle.html) | A loop repeats the frog’s jump before the dragon appears. |
+
+| [Gymnast](exercises/gymnast/gymnast.a2w) | [Jumping Frog](exercises/jumping-frog/jumping-frog.a2w) |
+| --- | --- |
+| ![The gymnast stands on the floor with both arms extended](exercises/gymnast/scene.png) | ![A character tells the frog “¡Muy bien!”](exercises/jumping-frog/scene.png) |
+| Moves, turns and rolls form a gymnastics routine. [Report (PDF)](exercises/gymnast/gymnast.pdf) | A reusable method controls the frog’s jump. [Visual program (HTML)](exercises/jumping-frog/jumping-frog.html) · [Report (PDF)](exercises/jumping-frog/jumping-frog.pdf) |
+
+| [Heights](exercises/heights/heights.a2w) | [Travel Cost](exercises/travel-cost/travel-cost.a2w) | [Bajo del mar](exercises/under-the-sea/under-the-sea.a2w) |
+| --- | --- | --- |
+| ![A character introduces the average with the speech bubble “Promedio igual a”](exercises/heights/scene.png) | ![A passenger jet seen from the side above a green field](exercises/travel-cost/scene.png) | ![The teacher fish asks the student “¿Estás listo para tu rutina?” on the sea floor](exercises/under-the-sea/under-the-sea.png) |
+| Enter a series of heights and the character reports their average, maximum and minimum. [Visual program (HTML)](exercises/heights/heights.html) | A distance prompt starts the fare calculation for a plane trip. | After the fish’s swimming routine, enter `no` to skip the replay. In testing, `MAR` gave `4.5` km/h for 1.5 km in 20 minutes. `EMBOTELLADORA` gave `1080.0` bottles in 90 minutes at 240 bottles per 20 minutes. [Visual program (HTML)](exercises/under-the-sea/under-the-sea.html) |
 
 ## Team project · Dr. Fluxograma
 
@@ -23,25 +42,6 @@ The team’s report shows the desert arrival, the sum inside the hideout and the
 The lab uses the report’s conversion factor of 2.21 lb/kg and counts zero as the first Fibonacci term.
 
 [Open the world in Alice 2](projects/dr-fluxograma/dr-fluxograma.a2w) · [Read the team report (PDF)](projects/dr-fluxograma/dr-fluxograma.pdf)
-
-## Exercise gallery
-
-These screenshots were taken during playback in Alice 2.6.1 on Windows. Select an exercise title to open its world file.
-
-| [Castle](exercises/castle/castle.a2w) | [Dragon and Frog](exercises/dragon-and-frog/dragon-and-frog.a2w) |
-| --- | --- |
-| ![A wizard greets three frogs outside a stone castle](exercises/castle/scene.png) | ![A red dragon lands beside a frog near a flag](exercises/dragon-and-frog/scene.png) |
-| A wizard and three frogs take turns across four scenes. [Visual program (HTML)](exercises/castle/castle.html) | A loop repeats the frog’s jump before the dragon appears. |
-
-| [Gymnast](exercises/gymnast/gymnast.a2w) | [Jumping Frog](exercises/jumping-frog/jumping-frog.a2w) |
-| --- | --- |
-| ![The gymnast stands on the floor with both arms extended](exercises/gymnast/scene.png) | ![A character tells the frog “¡Muy bien!”](exercises/jumping-frog/scene.png) |
-| Moves, turns and rolls form a gymnastics routine. [Report (PDF)](exercises/gymnast/gymnast.pdf) | A reusable method controls the frog’s jump. [Visual program (HTML)](exercises/jumping-frog/jumping-frog.html) · [Report (PDF)](exercises/jumping-frog/jumping-frog.pdf) |
-
-| [Heights](exercises/heights/heights.a2w) | [Travel Cost](exercises/travel-cost/travel-cost.a2w) | [Bajo del mar](exercises/under-the-sea/under-the-sea.a2w) |
-| --- | --- | --- |
-| ![A character introduces the average with the speech bubble “Promedio igual a”](exercises/heights/scene.png) | ![A passenger jet seen from the side above a green field](exercises/travel-cost/scene.png) | ![The teacher fish asks the student “¿Estás listo para tu rutina?” on the sea floor](exercises/under-the-sea/under-the-sea.png) |
-| Enter a series of heights and the character reports their average, maximum and minimum. [Visual program (HTML)](exercises/heights/heights.html) | A distance prompt starts the fare calculation for a plane trip. | After the fish’s swimming routine, enter `no` to skip the replay. In testing, `MAR` gave `4.5` km/h for 1.5 km in 20 minutes. `EMBOTELLADORA` gave `1080.0` bottles in 90 minutes at 240 bottles per 20 minutes. [Visual program (HTML)](exercises/under-the-sea/under-the-sea.html) |
 
 ## Getting started
 
