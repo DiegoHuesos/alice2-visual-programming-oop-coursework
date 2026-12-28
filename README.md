@@ -47,7 +47,7 @@ The lab uses the report’s conversion factor of 2.21 lb/kg and counts zero as t
 
 ## Getting started
 
-1. Download the coursework using **Code → Download ZIP** and extract it, or clone it with `git clone https://github.com/DiegoHuesos/alice2-visual-programming-coursework.git`.
+1. Download the coursework using **Code → Download ZIP** and extract it, or clone it with `git clone https://github.com/DiegoHuesos/alice2-visual-programming-oop-coursework.git`.
 2. Download [Alice 2.6.1 (English Gallery Complete)](https://www.alice.org/get-alice/alice-2/) for your operating system. On Windows, extract the entire ZIP before launching `Alice.exe`. On macOS, open the `.dmg` and drag Alice to Applications. On Debian or Ubuntu, install the downloaded package with `sudo apt install ./Alice_2_6_1.deb`.
 3. In Alice, select **File → Open World**, choose an `.a2w` file and click **Play**. To follow the visual program, open the method called by **When the world starts**. You can also open the HTML exports directly in a browser.
 
